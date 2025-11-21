@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="et">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eedu Residences — Live above the city</title>
+    <meta name="description" content="High‑rise residences with panoramic views in Tallinn’s business district—next to Stockmann." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="LOGO.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-elevate>
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="Home">
+          <img class="brand-logo" src="LOGO.svg" alt="Eedu" />
+        </a>
+        <nav class="main-nav">
+          <a href="#apartments" data-i18n="nav.apartments">Korterid</a>
+          <a href="#views" data-i18n="nav.views">Vaated ja asukoht</a>
+          <a href="#building" data-i18n="nav.building">Hoone</a>
+          <a href="#floorplans" data-i18n="nav.floorplans">Korruseplaanid</a>
+          <a href="#process" data-i18n="nav.process">Ostuprotsess</a>
+          <a href="#contact" class="cta" data-i18n="nav.cta">Broneeri tuur</a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" class="lang-toggle" data-toggle-lang>ENGLISH</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="home">
+      <!-- Hero -->
+      <section class="hero section" aria-label="Hero">
+        <div class="hero-logo" aria-hidden="true">
+          <img class="hero-logo-img" src="LOGO.svg" alt="Eedu" />
+        </div>
+        <div class="hero-media" data-parallax>
+          <!-- Replace with real skyline video or image -->
+          <img src="hero%20banner.jpg" alt="Eedu residences hero banner" />
+        </div>
+        
+        <div class="scroll-cue" aria-hidden="true" data-i18n="hero.scroll">Keri</div>
+      </section>
+
+      <!-- Proof strip -->
+      <section class="proof section" aria-label="Highlights">
+        <div class="container proof-grid">
+          <div class="proof-item"><span data-i18n="proof.floors.label">Korrused</span><strong data-i18n="proof.floors.value">7–30</strong></div>
+          <div class="proof-item"><span data-i18n="proof.design.label">Disain</span><strong data-i18n="proof.design.value">Vaatepõhine</strong></div>
+          <div class="proof-item"><span data-i18n="proof.cert.label">Sertifikaat</span><strong data-i18n="proof.cert.value">LEED Platinum siht</strong></div>
+          <div class="proof-item"><span data-i18n="proof.parking.label">Parkimine</span><strong data-i18n="proof.parking.value">Maa-alune</strong></div>
+          <div class="proof-item"><span data-i18n="proof.finishes.label">Viimistlused</span><strong data-i18n="proof.finishes.value">Premium</strong></div>
+        </div>
+      </section>
+
+      <!-- Views & Location Preview with orientation chips -->
+      <section id="views" class="views section" aria-label="Views and Location">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="eyebrow" data-i18n="views.heading">Vaated ja asukoht</h2>
+            <p class="lede" data-i18n="views.sub">Panoraamid suundade kaupa. Lülita päev/öö ja võrdle vaateid.</p>
+          </div>
+          <div class="controls">
+            <div class="chips" role="tablist" aria-label="Orientation">
+              <button class="chip active" data-orient="N" role="tab">N</button>
+              <button class="chip" data-orient="E" role="tab">E</button>
+              <button class="chip" data-orient="S" role="tab">S</button>
+              <button class="chip" data-orient="W" role="tab">W</button>
+            </div>
+            <div class="toggle">
+              <span data-i18n="views.day">Päev</span>
+              <label class="switch">
+                <input type="checkbox" id="dayNightToggle" />
+                <span class="slider"></span>
+              </label>
+              <span data-i18n="views.night">Öö</span>
+            </div>
+          </div>
+          <div class="pano" id="pano">
+            <img alt="Panorama" id="panoImg" />
+            <div class="landmarks" id="landmarks"></div>
+          </div>
+          <div class="map-note" data-i18n="views.note">Äripiirkonna süda • Stockmann 1 min • Vanalinn ~8–10 min</div>
+        </div>
+      </section>
+
+      <!-- Availability preview -->
+      <section id="apartments" class="availability section" aria-label="Availability">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="eyebrow" data-i18n="availability.heading">Saadavus</h2>
+            <p class="lede" data-i18n="availability.sub">Valitud korterid. Täielik kataloog ja võrdlus ilmuvad koos automaatse sünkimisega.</p>
+          </div>
+          <div class="cards">
+            <article class="card" data-anim>
+              <img src="https://images.unsplash.com/photo-1505692794403-34cb4b0c0c47?q=80&w=1200&auto=format&fit=crop" alt="Residence render" />
+              <div class="card-body">
+                <h3 data-i18n="availability.card1.title">2-toaline • Korrus 14 • Ida</h3>
+                <ul class="facts">
+                  <li data-i18n="availability.card1.fact1">68 m² neto</li>
+                  <li data-i18n="availability.card1.fact2">Rõdu 6 m²</li>
+                  <li data-i18n="availability.card1.fact3">€420 000</li>
+                </ul>
+                <a href="#contact" class="button small" data-i18n="availability.card.cta">Vaata lähemalt</a>
+              </div>
+            </article>
+            <article class="card" data-anim>
+              <img src="https://images.unsplash.com/photo-1523217582562-09d0def993a6?q=80&w=1200&auto=format&fit=crop" alt="Residence render" />
+              <div class="card-body">
+                <h3 data-i18n="availability.card2.title">3-toaline • Korrus 22 • Põhi</h3>
+                <ul class="facts">
+                  <li data-i18n="availability.card2.fact1">98 m² neto</li>
+                  <li data-i18n="availability.card2.fact2">Rõdu 10 m²</li>
+                  <li data-i18n="availability.card2.fact3">€690 000</li>
+                </ul>
+                <a href="#contact" class="button small" data-i18n="availability.card.cta">Vaata lähemalt</a>
+              </div>
+            </article>
+            <article class="card" data-anim>
+              <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=1200&auto=format&fit=crop" alt="Residence render" />
+              <div class="card-body">
+                <h3 data-i18n="availability.card3.title">Penthouse • Korrus 29 • Lõuna</h3>
+                <ul class="facts">
+                  <li data-i18n="availability.card3.fact1">162 m² neto</li>
+                  <li data-i18n="availability.card3.fact2">Terrass 28 m²</li>
+                  <li data-i18n="availability.card3.fact3">Hind päringu alusel</li>
+                </ul>
+                <a href="#contact" class="button small" data-i18n="availability.card.cta">Vaata lähemalt</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Building & Amenities -->
+      <section id="building" class="amenities section" aria-label="Building & Amenities">
+        <div class="container two-col">
+          <div class="copy" data-anim>
+            <h2 class="eyebrow" data-i18n="building.heading">Hoone ja mugavused</h2>
+            <p class="lede" data-i18n="building.sub">LEED Platinum sihtmärk kõrghoone turvalise fuajee, liftide, pakiautomaatide ning maa-aluse parkimisega, sh EV-valmidus.</p>
+            <ul class="list">
+              <li data-i18n="building.list1">Elanike lounge ja privaatne söögiala</li>
+              <li data-i18n="building.list2">Heaolu: jõusaal, saun ja spaa</li>
+              <li data-i18n="building.list3">Rattahoidla ja panipaigad</li>
+            </ul>
+          </div>
+          <div class="media" data-anim>
+            <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?q=80&w=1400&auto=format&fit=crop" alt="Lobby" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Floorplans & Stacks -->
+      <section id="floorplans" class="floorplans section" aria-label="Floorplans & Stacks">
+        <div class="container two-col">
+          <div class="media" data-anim>
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1400&auto=format&fit=crop" alt="Floor plan" />
+          </div>
+          <div class="copy" data-anim>
+            <h2 class="eyebrow" data-i18n="floorplans.heading">Korruseplaanid ja vertikaalid</h2>
+            <p class="lede" data-i18n="floorplans.sub">Avasta korpuseid 7–30 ja laadi alla täismahus korruseplaanid. Interaktiivsed vaated lisanduvad otseandmete sünkega.</p>
+            <a href="#contact" class="button" data-i18n="floorplans.cta">Küsi korruseplaane</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process -->
+      <section id="process" class="process section" aria-label="Buying Process">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="eyebrow" data-i18n="process.heading">Ostuprotsess</h2>
+            <p class="lede" data-i18n="process.sub">Päring → Broneering → Leping → Sisekujundus → Üleandmine</p>
+          </div>
+          <div class="steps">
+            <div class="step" data-anim>
+              <span class="step-num">1</span>
+              <h3 data-i18n="process.step1.title">Päring</h3>
+              <p data-i18n="process.step1.body">Jaga oma eelistusi ja lepi kokku privaatne tuur.</p>
+            </div>
+            <div class="step" data-anim>
+              <span class="step-num">2</span>
+              <h3 data-i18n="process.step2.title">Broneering</h3>
+              <p data-i18n="process.step2.body">Kindlusta valitud korter broneerimislepinguga.</p>
+            </div>
+            <div class="step" data-anim>
+              <span class="step-num">3</span>
+              <h3 data-i18n="process.step3.title">Leping</h3>
+              <p data-i18n="process.step3.body">Lõpeta tingimused ja tähtajad; toetame juriidilise ülevaatega.</p>
+            </div>
+            <div class="step" data-anim>
+              <span class="step-num">4</span>
+              <h3 data-i18n="process.step4.title">Interjöör</h3>
+              <p data-i18n="process.step4.body">Vali viimistlused ja lisad meie meeskonna toel.</p>
+            </div>
+            <div class="step" data-anim>
+              <span class="step-num">5</span>
+              <h3 data-i18n="process.step5.title">Üleandmine</h3>
+              <p data-i18n="process.step5.body">Koli sisse ja naudi vaadet — tugi kättesaadav esimesest päevast.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust & Press -->
+      <section class="press section" aria-label="Trust & Press">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="eyebrow" data-i18n="press.heading">Usaldus ja meedia</h2>
+            <p class="lede" data-i18n="press.sub">Tsitaadid ja meedialogod (kohandatavad kohatäitjad).</p>
+          </div>
+          <div class="logo-row">
+            <div class="logo">Logo A</div>
+            <div class="logo">Logo B</div>
+            <div class="logo">Logo C</div>
+            <div class="logo">Logo D</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lead capture -->
+      <section id="contact" class="lead section" aria-label="Lead Capture">
+        <div class="container two-col">
+          <div class="copy" data-anim>
+            <h2 class="eyebrow" data-i18n="lead.heading">Broneeri privaatne tuur</h2>
+            <p class="lede" data-i18n="lead.sub">Brošüür avaneb kohe pärast saatmist. Võtame sinuga peagi ühendust.</p>
+            <ul class="list small">
+              <li data-i18n="lead.email">E-post: sales@metro.ee</li>
+              <li data-i18n="lead.address">Aadress: Lennuki 4, 10114 Tallinn</li>
+            </ul>
+          </div>
+          <form class="form" id="leadForm" data-anim>
+            <label>
+              <span data-i18n="form.name.label">Nimi</span>
+              <input type="text" name="name" required data-i18n-placeholder="form.name.placeholder" />
+            </label>
+            <label>
+              <span data-i18n="form.email.label">E-post</span>
+              <input type="email" name="email" required data-i18n-placeholder="form.email.placeholder" />
+            </label>
+            <label>
+              <span data-i18n="form.phone.label">Telefon (valikuline)</span>
+              <input type="tel" name="phone" data-i18n-placeholder="form.phone.placeholder" />
+            </label>
+            <label>
+              <span data-i18n="form.message.label">Sõnum</span>
+              <textarea name="message" rows="4" data-i18n-placeholder="form.message.placeholder"></textarea>
+            </label>
+            <div class="form-row">
+              <label class="checkbox">
+                <input type="checkbox" name="consent" required />
+                <span data-i18n="form.consent">Nõustun, et minuga võetakse ühendust, ja kinnitan privaatsustingimused.</span>
+              </label>
+            </div>
+            <button class="button primary" type="submit" data-i18n="form.submit">Saada ja ava brošüür</button>
+            <p class="form-note" id="formNote" role="status" data-i18n="form.note"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="left">
+          <div class="brand">Eedu</div>
+          <div class="legal" data-i18n="footer.legal">© 2025 Eedu Residentsid • Privaatsus • Küpsised • Tingimused</div>
+        </div>
+        <div class="right">
+          <nav class="footer-nav">
+            <a href="#" aria-disabled="true">ET</a>
+            <a href="#" aria-disabled="true">EN</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
+
