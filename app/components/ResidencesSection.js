@@ -37,7 +37,7 @@ const ResidencesSection = ({ t, lang }) => {
 
     return (
         <section className="residences-section section" aria-label="Residences">
-            <div className="container">
+            <div className="page-container">
                 <div className="residences-header">
                     <div className="residences-header-left">
                         <MagnetText as="h2" className="residences-title">
@@ -72,7 +72,7 @@ const ResidencesSection = ({ t, lang }) => {
                         ref={trackRef}
                         onTransitionEnd={handleTransitionEnd}
                         style={{
-                            transform: `translateX(calc(-${currentIndex * (100 / 3.5)}% - ${currentIndex * 20}px))`,
+                            transform: `translateX(calc(-${currentIndex * (100 / 2)}% - ${currentIndex * 20}px))`,
                             transition: isTransitioning ? 'transform 0.5s ease-in-out' : 'none',
                             display: 'flex',
                             gap: '20px'
@@ -83,7 +83,7 @@ const ResidencesSection = ({ t, lang }) => {
                                 className="residences-item"
                                 key={index}
                                 style={{
-                                    flex: '0 0 calc(100% / 3.5)',
+                                    flex: '0 0 calc(100% / 2)',
                                     minWidth: '300px'
                                 }}
                             >

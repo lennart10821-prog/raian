@@ -40,37 +40,37 @@ const translations = {
           label: 'Elutuba',
           description: 'Avarad, valgusküllased ruumid, kus kaasaegne disain kohtub ülima mugavusega.',
           link: 'Vaata lähemalt',
-          image: '/interior/interior.jpg'
+          image: '/interior/3D/001.Berlin.jpg'
         },
         {
           label: 'Magamistuba',
           description: 'Rahustav varjupaik pehmete toonide ja kvaliteetsete materjalidega.',
           link: 'Vaata lähemalt',
-          image: '/interior/interior image.jpeg'
+          image: '/interior/3D/005.Helsinki.jpg'
         },
         {
           label: 'Köök',
           description: 'Funktsionaalne ja stiilne, varustatud tipptasemel tehnikaga.',
           link: 'Vaata lähemalt',
-          image: '/interior/interior.jpg'
+          image: '/interior/3D/009.Tokyo.jpg'
         },
         {
           label: 'Vannituba',
           description: 'Spaa-laadne atmosfäär lõõgastumiseks pärast pikka päeva.',
           link: 'Vaata lähemalt',
-          image: '/interior/interior image.jpeg'
+          image: '/interior/3D/002.Berlin.jpg'
         },
         {
           label: 'Kodukontor',
           description: 'Inspireeriv töökeskkond vaatega linnale.',
           link: 'Vaata lähemalt',
-          image: '/interior/interior.jpg'
+          image: '/interior/3D/006.Helsinki.jpg'
         },
         {
           label: 'Esik',
           description: 'Elegantne vastuvõtt, mis loob esimese mulje.',
           link: 'Vaata lähemalt',
-          image: '/interior/interior image.jpeg'
+          image: '/interior/3D/010.Berlin.jpg'
         }
       ]
     },
@@ -224,10 +224,6 @@ const translations = {
       section2: {
         tagline: 'UUS PEATÜKK',
         description: 'Kodud disainitud täiuslikkuseni'
-      },
-      section3: {
-        tagline: 'PANORAAMILISED LINNAVAATED',
-        description: 'Nautige hingetõmbavaid vaateid ilusa Tallinna linna peale.'
       }
     },
     eeduAmenities: {
@@ -251,43 +247,11 @@ const translations = {
       balcony: 'Rõdu',
       priceOnRequest: 'Hind Kokkuleppel'
     },
-    eeduLocation: {
-      title: 'Sobiv Asukoht',
-      subtitle: 'Tallinna südames',
-      stockmann: 'Stockmann',
-      theatre: 'Eesti Teater',
-      rotermann: 'Rotermanni Kvartal',
-      walkingDistance: 'm jalgsi'
-    },
     eeduCta: {
       title: 'Valmis Leidma Oma Kodu?',
       subtitle: 'Broneerige vaatamine või tutvuge saadaolevate korteritega',
       schedule: 'Broneeri Vaatamine',
       viewApartments: 'Vaata Kortereid'
-    },
-    eeduNews: {
-      title: 'Uudised ja Uuendused',
-      readMore: 'Loe Edasi',
-      item1: {
-        date: '2024-01-15',
-        title: 'Suurepärane Avamispäev',
-        excerpt: 'Liituge EEDU Korterite ametliku avamisega'
-      },
-      item2: {
-        date: '2024-01-10',
-        title: 'Jätkusuutliku Elu Algatus',
-        excerpt: 'Meie pühendumus LEED Plaatina sertifitseerimisele'
-      },
-      item3: {
-        date: '2024-01-05',
-        title: 'Uued Mugavused Saadaval',
-        excerpt: 'Spordiklubi ja katusekohvik nüüd elanikele avatud'
-      },
-      item4: {
-        date: '2023-12-20',
-        title: 'Ehitusmärkmik',
-        excerpt: 'Hoone valmimine ja lõplikud kontrollid'
-      }
     }
   },
   en: {
@@ -319,37 +283,37 @@ const translations = {
           label: 'Living Room',
           description: 'Spacious, light-filled spaces where modern design meets ultimate comfort.',
           link: 'View Details',
-          image: '/interior/interior.jpg'
+          image: '/interior/3D/001.Berlin.jpg'
         },
         {
           label: 'Bedroom',
-          description: 'A calming sanctuary featuring soft tones and premium materials.',
+          description: 'Avarad, valgusküllased ruumid, kus kaasaegne disain kohtub ülima mugavusega.',
           link: 'View Details',
-          image: '/interior/interior image.jpeg'
+          image: '/interior/3D/005.Helsinki.jpg'
         },
         {
           label: 'Kitchen',
           description: 'Functional and stylish, equipped with top-tier appliances.',
           link: 'View Details',
-          image: '/interior/interior.jpg'
+          image: '/interior/3D/009.Tokyo.jpg'
         },
         {
           label: 'Bathroom',
           description: 'Spa-like atmosphere for relaxation after a long day.',
           link: 'View Details',
-          image: '/interior/interior image.jpeg'
+          image: '/interior/3D/002.Berlin.jpg'
         },
         {
           label: 'Home Office',
           description: 'Inspiring work environment with city views.',
           link: 'View Details',
-          image: '/interior/interior.jpg'
+          image: '/interior/3D/006.Helsinki.jpg'
         },
         {
           label: 'Hallway',
           description: 'Elegant reception creating a lasting first impression.',
           link: 'View Details',
-          image: '/interior/interior image.jpeg'
+          image: '/interior/3D/010.Berlin.jpg'
         }
       ]
     },
@@ -368,7 +332,7 @@ const translations = {
     features: {
       item1: {
         label: 'Contemporary Living',
-        imageSrc: '/interior.jpg',
+        imageSrc: '/Indoor.jpg',
         href: '#apartments'
       },
       item2: {
@@ -466,7 +430,7 @@ const translations = {
           title: 'New Interior Options Available',
           excerpt: 'Discover new interior options that suit every taste and lifestyle.',
           date: 'January 5, 2024',
-          image: '/interior.jpg',
+          image: '/Indoor.jpg',
           href: '#'
         }
       ]
@@ -503,70 +467,13 @@ const translations = {
       section2: {
         tagline: 'NEW CHAPTER',
         description: 'Homes designed to excellence'
-      },
-      section3: {
-        tagline: 'PANORAMIC CITYSCAPES',
-        description: 'Enjoy breathtaking views across the beautiful city of Tallinn.'
       }
-    },
-    eeduAmenities: {
-      title: 'Building & Amenities',
-      subtitle: 'Experience luxury living',
-      gym: 'Gym',
-      parking: 'Parking',
-      lounge: 'Lounge',
-      terrace: 'Terrace',
-      smarthouse: 'Smart House'
-    },
-    eeduApartments: {
-      title: 'Featured Apartments',
-      subtitle: 'Discover your perfect home',
-      viewAll: 'View All Apartments',
-      liveLuxuriously: 'Live Luxuriously',
-      floor: 'Floor {{floor}}',
-      bedrooms: '{{count}} bedroom',
-      viewDetails: 'View Details',
-      net: 'Net Area',
-      balcony: 'Balcony',
-      priceOnRequest: 'Price on Request'
-    },
-    eeduLocation: {
-      title: 'Prime Location',
-      subtitle: 'In the heart of Tallinn',
-      stockmann: 'Stockmann',
-      theatre: 'Estonian Theatre',
-      rotermann: 'Rotermann Quarter',
-      walkingDistance: 'm walking distance'
     },
     eeduCta: {
       title: 'Ready to Find Your Home?',
       subtitle: 'Schedule a viewing or explore our available apartments',
       schedule: 'Schedule a Viewing',
       viewApartments: 'View Apartments'
-    },
-    eeduNews: {
-      title: 'News & Updates',
-      readMore: 'Read More',
-      item1: {
-        date: '2024-01-15',
-        title: 'Grand Opening Celebration',
-        excerpt: 'Join us for the official opening of EEDU Apartments'
-      },
-      item2: {
-        date: '2024-01-10',
-        title: 'Sustainable Living Initiative',
-        excerpt: 'Our commitment to LEED Platinum certification'
-      },
-      item3: {
-        date: '2024-01-05',
-        title: 'New Amenities Available',
-        excerpt: 'Sports club and roof garden now open to residents'
-      },
-      item4: {
-        date: '2023-12-20',
-        title: 'Construction Milestone',
-        excerpt: 'Building completion and final inspections'
-      }
     }
   }
 };
@@ -598,6 +505,7 @@ function ImageCollageSection() {
 
   return (
     <section className="collage-section">
+      <div className="collage-overlay-title">The View From Your Home</div>
       {images.map((src, index) => (
         <div
           key={`collage-${index}`}
@@ -624,7 +532,7 @@ export default function HomePage() {
   const [lang, setLang] = useState('en');
   const [formLocked, setFormLocked] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [stepInsideImage, setStepInsideImage] = useState('/hoonest_image_2.jpg');
+  const [stepInsideImage, setStepInsideImage] = useState('/interior/interiorimage.jpeg');
 
   useEffect(() => {
     const images = [
@@ -917,7 +825,7 @@ export default function HomePage() {
               className="hero-image"
             />
           </div>
-          <div className="hero-bottom-left-text" ref={heroBottomTextRef}>
+          <div className="hero-bottom-left-text fade-up" ref={heroBottomTextRef}>
             {t.hero.bottomText}
           </div>
           <div className="scroll-cue" aria-hidden="true">
@@ -925,50 +833,51 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section id="text-showcase" className="text-showcase-split" aria-label="Vision">
-          <div className="text-showcase-left">
-            <img
-              src="/Cam_0160000_only_grass-1.jpg"
-              alt="Balcony view of city skyline"
-              className="text-showcase-image"
-              loading="lazy"
-            />
-          </div>
-          <div className="text-showcase-right">
-            <div className="text-showcase-content" data-anim>
-              <MagnetText as="h2" className="text-showcase-title">
-                {t.textShowcase.title}
-              </MagnetText>
-              <p className="text-showcase-body">
-                {t.textShowcase.body}
-              </p>
-              <p className="text-showcase-footer">
-                {t.textShowcase.footer}
-              </p>
+        {/* 2. LIVE ABOVE THE CITY */}
+        <section id="text-showcase" className="text-showcase-section" aria-label="Vision">
+          <div className="page-container">
+            <div className="text-showcase-inner">
+              <div className="text-showcase-left fade-up stagger-1">
+                <img
+                  src="/exterior.jpg"
+                  alt="Balcony view of city skyline"
+                  className="text-showcase-image"
+                  loading="lazy"
+                />
+              </div>
+              <div className="text-showcase-right fade-up stagger-2">
+                <div className="text-showcase-content">
+                  <MagnetText as="h2" className="text-showcase-title">
+                    {t.textShowcase.title}
+                  </MagnetText>
+                  <p className="text-showcase-body">
+                    {t.textShowcase.body}
+                  </p>
+                  <p className="text-showcase-footer">
+                    {t.textShowcase.footer}
+                  </p>
 
-              <nav className="text-showcase-nav">
-                <ul>
-                  <li><a href="#residences">{t.textShowcase.nav.residences}</a></li>
-                  <li><a href="#amenities">{t.textShowcase.nav.amenities}</a></li>
-                  <li><a href="#nomad">{t.textShowcase.nav.nomad}</a></li>
-                  <li><a href="#availability">{t.textShowcase.nav.availability}</a></li>
-                </ul>
-              </nav>
+                  <nav className="text-showcase-nav">
+                    <ul>
+                      <li><a href="#residences">{t.textShowcase.nav.residences}</a></li>
+                      <li><a href="#amenities">{t.textShowcase.nav.amenities}</a></li>
+                      <li><a href="#nomad">{t.textShowcase.nav.nomad}</a></li>
+                      <li><a href="#availability">{t.textShowcase.nav.availability}</a></li>
+                    </ul>
+                  </nav>
+                </div>
+              </div>
             </div>
           </div>
         </section>
 
+        {/* 3. PANORAMIC VIEW SLIDER */}
         <MemoizedImageCollageSection />
 
+        {/* 4. RESIDENCES SECTION */}
         <MemoizedResidencesSection t={t} lang={lang} />
 
-
-
-
-
-
-
-        {/* Step Inside - Full Screen Section */}
+        {/* 5. STEP INSIDE */}
         <section className="step-inside-section" aria-label="Step Inside">
           <div className="step-inside-image-container">
             <img
@@ -987,18 +896,18 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Design Section 2 */}
+        {/* 6. DESIGN SECTION 2 */}
         <section className="design-section-2 section" aria-label="Design">
-          <div className="container">
-            <div className="design-text-content">
+          <div className="page-container">
+            <div className="design-text-content fade-up">
               <p className="design-tagline">{t.design.section2.tagline}</p>
               <p className="design-description">{t.design.section2.description}</p>
             </div>
 
             <div className="design-images-row">
-              <div className="design-image-small">
+              <div className="design-image-small fade-up stagger-1">
                 <img
-                  src="/304.Helsinki.jpg"
+                  src="/Roofview.jpg"
                   alt="Interior design"
                   className="design-img"
                   loading="lazy"
@@ -1007,9 +916,9 @@ export default function HomePage() {
                   }}
                 />
               </div>
-              <div className="design-image-large">
+              <div className="design-image-large fade-up stagger-2">
                 <img
-                  src="/eedu-2.jpeg"
+                  src="/Rooftop.jpg"
                   alt="Architectural detail"
                   className="design-img"
                   loading="lazy"
@@ -1020,110 +929,28 @@ export default function HomePage() {
               </div>
             </div>
           </div>
+        </section>
 
-          <div className="design-full-width-image">
-            <img
-              src="/Indoor.jpg"
-              alt="Design showcase"
-              className="design-img-full"
-              loading="lazy"
-              onError={(e) => {
-                e.target.src = "https://images.unsplash.com/photo-1600607687644-c7171b42498b?q=80&w=2000&auto=format";
-              }}
+        {/* 7. FEATURES SECTION */}
+        <section id="apartments" className="three-image-feature section" aria-label="Features" key={`features-${lang}`}>
+          <div className="page-container fade-up">
+            <MemoizedThreeImageFeatureSection
+              items={[t.features.item1, t.features.item2, t.features.item3]}
+              lang={lang}
             />
           </div>
         </section>
 
-        {/* Eedu News Section */}
-        <section className="eedu-news-section section" aria-label="News">
-          <div className="container">
-            <div className="section-head">
-              <MagnetText as="h2" className="eyebrow">{t.eeduNews.title}</MagnetText>
-            </div>
-
-            <div className="eedu-news-grid">
-              <div className="eedu-news-card">
-                <div className="eedu-news-date">{t.eeduNews.item1.date}</div>
-                <h3 className="eedu-news-title">{t.eeduNews.item1.title}</h3>
-                <p className="eedu-news-excerpt">{t.eeduNews.item1.excerpt}</p>
-                <a href="#" className="eedu-news-link">{t.eeduNews.readMore} →</a>
-              </div>
-
-              <div className="eedu-news-card">
-                <div className="eedu-news-date">{t.eeduNews.item2.date}</div>
-                <h3 className="eedu-news-title">{t.eeduNews.item2.title}</h3>
-                <p className="eedu-news-excerpt">{t.eeduNews.item2.excerpt}</p>
-                <a href="#" className="eedu-news-link">{t.eeduNews.readMore} →</a>
-              </div>
-
-              <div className="eedu-news-card">
-                <div className="eedu-news-date">{t.eeduNews.item3.date}</div>
-                <h3 className="eedu-news-title">{t.eeduNews.item3.title}</h3>
-                <p className="eedu-news-excerpt">{t.eeduNews.item3.excerpt}</p>
-                <a href="#" className="eedu-news-link">{t.eeduNews.readMore} →</a>
-              </div>
-
-              <div className="eedu-news-card">
-                <div className="eedu-news-date">{t.eeduNews.item4.date}</div>
-                <h3 className="eedu-news-title">{t.eeduNews.item4.title}</h3>
-                <p className="eedu-news-excerpt">{t.eeduNews.item4.excerpt}</p>
-                <a href="#" className="eedu-news-link">{t.eeduNews.readMore} →</a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Prime Location Section */}
-        <section id="apartments" className="three-image-feature section" aria-label="Features" key={`features-${lang}`}>
-          <MemoizedThreeImageFeatureSection
-            items={[t.features.item1, t.features.item2, t.features.item3]}
-            lang={lang}
-          />
-        </section>
-
-        <section className="eedu-location-section section" aria-label="Location">
-          <div className="container">
-            <div className="eedu-location-map">
-              <iframe
-                src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=Lennuki+4,Tallinn,Estonia&zoom=15&maptype=roadmap"
-                width="100%"
-                height="500"
-                style={{ border: 0, borderRadius: '8px' }}
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="EEDU Apartments at Lennuki 4, Tallinn"
-              />
-            </div>
-          </div>
-        </section>
-
-        {/* Final CTA Section */}
-        <section className="eedu-cta-section section" aria-label="Call to Action">
-          <div className="container">
-            <div className="eedu-cta-content">
-              <h2 className="eedu-cta-title">{t.eeduCta.title}</h2>
-              <p className="eedu-cta-subtitle">{t.eeduCta.subtitle}</p>
-              <div className="eedu-cta-buttons">
-                <a href="#contact" className="eedu-cta-button primary">{t.eeduCta.schedule}</a>
-                <a href="#apartments" className="eedu-cta-button secondary">{t.eeduCta.viewApartments}</a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-
-
 
         <section id="blog" className="blog section" aria-label="News & Updates">
-          <div className="container">
-            <div className="section-head">
+          <div className="page-container">
+            <div className="section-head fade-up">
               <MagnetText key={`blog-heading-${lang}`} className="eyebrow">{t.blog.heading}</MagnetText>
               <MagnetText key={`blog-sub-${lang}`} className="lede">{t.blog.sub}</MagnetText>
             </div>
             <div className="blog-grid">
               {t.blog.posts.map((post, index) => (
-                <article className="blog-card" data-anim key={`post-${index}`}>
+                <article className="blog-card fade-up" style={{ animationDelay: `${index * 100}ms` }} key={`post-${index}`}>
                   <div className="blog-card-image">
                     <MagnetImage src={post.image} alt={post.title} />
                   </div>
@@ -1142,7 +969,7 @@ export default function HomePage() {
         </section>
 
         <section id="contact" className="lead section" aria-label="Lead Capture">
-          <div className="container">
+          <div className="page-container">
 
             <div className="contact-split">
               <div className="contact-map-wrapper" data-anim>
