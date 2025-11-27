@@ -1083,31 +1083,6 @@ export default function HomePage() {
 
         <section className="eedu-location-section section" aria-label="Location">
           <div className="container">
-            <div className="section-head">
-              <MagnetText as="h2" className="eyebrow">{t.eeduLocation.title}</MagnetText>
-              <p className="lede">{t.eeduLocation.subtitle}</p>
-            </div>
-
-            <div className="eedu-location-grid">
-              <div className="eedu-location-card">
-                <div className="eedu-location-icon">📍</div>
-                <h3 className="eedu-location-name">{t.eeduLocation.stockmann}</h3>
-                <p className="eedu-location-distance">200 {t.eeduLocation.walkingDistance}</p>
-              </div>
-
-              <div className="eedu-location-card">
-                <div className="eedu-location-icon">📍</div>
-                <h3 className="eedu-location-name">{t.eeduLocation.theatre}</h3>
-                <p className="eedu-location-distance">500 {t.eeduLocation.walkingDistance}</p>
-              </div>
-
-              <div className="eedu-location-card">
-                <div className="eedu-location-icon">📍</div>
-                <h3 className="eedu-location-name">{t.eeduLocation.rotermann}</h3>
-                <p className="eedu-location-distance">800 {t.eeduLocation.walkingDistance}</p>
-              </div>
-            </div>
-
             <div className="eedu-location-map">
               <iframe
                 src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=Lennuki+4,Tallinn,Estonia&zoom=15&maptype=roadmap"
