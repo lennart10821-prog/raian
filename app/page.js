@@ -578,10 +578,10 @@ function ImageCollageSection() {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const images = [
-    '/Old town view.jpg',
-    '/Rooftop.jpg',
-    '/Roofview.jpg',
-    '/Indoor.jpg'
+    '/panorams/panoraamid 7, 14, 21, 28/Torn 7. korrus 25m PANORAAM.jpg',
+    '/panorams/panoraamid 7, 14, 21, 28/Torn 14. korrus 48.1m PANORAAM.jpg',
+    '/panorams/panoraamid 7, 14, 21, 28/Torn 21. korrus 71.4m PANORAAM.jpg',
+    '/panorams/panoraamid 7, 14, 21, 28/Torn 28. korrus 98.8m PANORAAM.jpg'
   ];
 
   useEffect(() => {
