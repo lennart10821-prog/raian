@@ -994,6 +994,31 @@ export default function HomePage() {
               <p className="design-tagline">{t.design.section2.tagline}</p>
               <p className="design-description">{t.design.section2.description}</p>
             </div>
+
+            <div className="design-images-row">
+              <div className="design-image-small">
+                <img
+                  src="/304.Helsinki.jpg"
+                  alt="Interior design"
+                  className="design-img"
+                  loading="lazy"
+                  onError={(e) => {
+                    e.target.src = "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format";
+                  }}
+                />
+              </div>
+              <div className="design-image-large">
+                <img
+                  src="/eedu-2.jpeg"
+                  alt="Architectural detail"
+                  className="design-img"
+                  loading="lazy"
+                  onError={(e) => {
+                    e.target.src = "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format";
+                  }}
+                />
+              </div>
+            </div>
           </div>
 
           <div className="design-full-width-image">
