@@ -1,1 +1,0 @@
-self.__REACT_LOADABLE_MANIFEST="{\"app/page.js -> gsap/ScrollTrigger\":{\"id\":\"app/page.js -> gsap/ScrollTrigger\",\"files\":[]}}"

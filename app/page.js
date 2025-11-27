@@ -1,11 +1,14 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState, useCallback } from 'react';
+import { useEffect, useMemo, useRef, useState, memo } from 'react';
 import { gsap } from 'gsap';
 import ThreeImageFeatureSection from './components/ThreeImageFeatureSection';
-import Image3D from './components/Image3D';
 import ResidencesSection from './components/ResidencesSection';
 import { MagnetText, MagnetImage } from './components/Magnet';
+
+const MemoizedThreeImageFeatureSection = memo(ThreeImageFeatureSection);
+const MemoizedResidencesSection = memo(ResidencesSection);
+const MemoizedImageCollageSection = memo(ImageCollageSection);
 
 const translations = {
   et: {
@@ -20,7 +23,7 @@ const translations = {
     textShowcase: {
       title: 'Elu linna kohal.',
       body: 'Selle südames. Vaikne luksus. Minutid kõigest.',
-      footer: 'Tipptaseme auhind & Parima kõrghoone võitja',
+      footer: '',
       nav: {
         residences: 'Korterid',
         amenities: 'Mugavused',
@@ -34,40 +37,40 @@ const translations = {
       cta: 'Vaata saadavust',
       items: [
         {
-          label: 'Korterid',
-          description: 'Avarad planeeringud ja maast laeni aknad pakuvad hingematvaid vaateid linnale.',
-          link: 'Funktsioonid ja viimistlus',
-          image: '/interior.jpg'
+          label: 'Elutuba',
+          description: 'Avarad, valgusküllased ruumid, kus kaasaegne disain kohtub ülima mugavusega.',
+          link: 'Vaata lähemalt',
+          image: '/interior/interior.jpg'
         },
         {
-          label: 'Penthouse',
-          description: 'Ülim luksus privaatsete terrasside ja eksklusiivsete mugavustega.',
-          link: 'Funktsioonid ja viimistlus',
-          image: '/Rooftop.jpg'
+          label: 'Magamistuba',
+          description: 'Rahustav varjupaik pehmete toonide ja kvaliteetsete materjalidega.',
+          link: 'Vaata lähemalt',
+          image: '/interior/interior image.jpeg'
         },
         {
-          label: 'Stuudiokorterid',
-          description: 'Kompaktsed ja nutikad lahendused linnaelu nautimiseks.',
-          link: 'Funktsioonid ja viimistlus',
-          image: '/amenity-lifestyle-CzZ1S4u5.jpg'
+          label: 'Köök',
+          description: 'Funktsionaalne ja stiilne, varustatud tipptasemel tehnikaga.',
+          link: 'Vaata lähemalt',
+          image: '/interior/interior.jpg'
         },
         {
-          label: 'Kahetoalised',
-          description: 'Ideaalne tasakaal ruumi ja mugavuse vahel.',
-          link: 'Funktsioonid ja viimistlus',
-          image: '/amenity-booking-C6Ty1FZb.jpg'
+          label: 'Vannituba',
+          description: 'Spaa-laadne atmosfäär lõõgastumiseks pärast pikka päeva.',
+          link: 'Vaata lähemalt',
+          image: '/interior/interior image.jpeg'
         },
         {
-          label: 'Kolmetoalised',
-          description: 'Avarad kodud peredele või kodukontori jaoks.',
-          link: 'Funktsioonid ja viimistlus',
-          image: '/amenity-sports-UUSxFqaF.jpg'
+          label: 'Kodukontor',
+          description: 'Inspireeriv töökeskkond vaatega linnale.',
+          link: 'Vaata lähemalt',
+          image: '/interior/interior.jpg'
         },
         {
-          label: 'Loftid',
-          description: 'Kõrged laed ja tööstuslik stiil modernse viimistlusega.',
-          link: 'Funktsioonid ja viimistlus',
-          image: '/amenity-roof-BUx2-icC.jpg'
+          label: 'Esik',
+          description: 'Elegantne vastuvõtt, mis loob esimese mulje.',
+          link: 'Vaata lähemalt',
+          image: '/interior/interior image.jpeg'
         }
       ]
     },
@@ -205,10 +208,7 @@ const translations = {
       note: '',
       success: 'Aitäh! Brošüür avaneb…'
     },
-    quote: {
-      text: 'Apartemendid pakuvad rafineeritud, hubast ja põhjamaise sarmiga interjööri. Disainis kohtuvad mugavus ja ajatu klassika, luues ideaalse valiku neile, kes hindavad kõrget kvaliteeti ja esteetilist naudingut, kompromisse mugavuse arvelt tegemata.',
-      attribution: '— Margit Argus, Studio ARGUS partner ja sisearhitekt'
-    },
+
     footer: {
       legal: (year) => `© ${year} Eedu Residences • Privaatsus • Küpsised • Tingimused`
     },
@@ -216,14 +216,7 @@ const translations = {
       et: 'ENGLISH',
       en: 'EESTI'
     },
-    views360: {
-      title: '360° Vaated',
-      subtitle: 'Avastage meie korterid igast nurkast',
-      floor7: '7. korrus',
-      floor14: '14. korrus',
-      floor21: '21. korrus',
-      floor28: '28. korrus'
-    },
+
     stepInside: {
       title: 'ASTU SISSE'
     },
@@ -309,7 +302,7 @@ const translations = {
     textShowcase: {
       title: 'Live above the city.',
       body: 'In the heart of it. Quiet luxury. Minutes from everything.',
-      footer: 'Award of Excellence & Winner for Best Tall Residential Building',
+      footer: '',
       nav: {
         residences: 'Residences',
         amenities: 'Amenities',
@@ -323,40 +316,40 @@ const translations = {
       cta: 'View Availability',
       items: [
         {
-          label: 'Apartments',
-          description: 'Spacious layouts and floor-to-ceiling windows offer breathtaking views of the city.',
-          link: 'Features & Finishes',
-          image: '/interior.jpg'
+          label: 'Living Room',
+          description: 'Spacious, light-filled spaces where modern design meets ultimate comfort.',
+          link: 'View Details',
+          image: '/interior/interior.jpg'
         },
         {
-          label: 'Penthouses',
-          description: 'The ultimate in luxury with private terraces and exclusive amenities.',
-          link: 'Features & Finishes',
-          image: '/Rooftop.jpg'
+          label: 'Bedroom',
+          description: 'A calming sanctuary featuring soft tones and premium materials.',
+          link: 'View Details',
+          image: '/interior/interior image.jpeg'
         },
         {
-          label: 'Studios',
-          description: 'Compact and smart solutions for enjoying city life.',
-          link: 'Features & Finishes',
-          image: '/amenity-lifestyle-CzZ1S4u5.jpg'
+          label: 'Kitchen',
+          description: 'Functional and stylish, equipped with top-tier appliances.',
+          link: 'View Details',
+          image: '/interior/interior.jpg'
         },
         {
-          label: 'One-Bedroom',
-          description: 'The perfect balance between space and comfort.',
-          link: 'Features & Finishes',
-          image: '/amenity-booking-C6Ty1FZb.jpg'
+          label: 'Bathroom',
+          description: 'Spa-like atmosphere for relaxation after a long day.',
+          link: 'View Details',
+          image: '/interior/interior image.jpeg'
         },
         {
-          label: 'Two-Bedroom',
-          description: 'Spacious homes for families or home offices.',
-          link: 'Features & Finishes',
-          image: '/amenity-sports-UUSxFqaF.jpg'
+          label: 'Home Office',
+          description: 'Inspiring work environment with city views.',
+          link: 'View Details',
+          image: '/interior/interior.jpg'
         },
         {
-          label: 'Lofts',
-          description: 'High ceilings and industrial style with modern finishes.',
-          link: 'Features & Finishes',
-          image: '/amenity-roof-BUx2-icC.jpg'
+          label: 'Hallway',
+          description: 'Elegant reception creating a lasting first impression.',
+          link: 'View Details',
+          image: '/interior/interior image.jpeg'
         }
       ]
     },
@@ -494,10 +487,7 @@ const translations = {
       note: '',
       success: 'Thank you! Downloading brochure…'
     },
-    quote: {
-      text: 'Apartments offer refined, cozy interiors with Nordic charm. Design meets comfort and timeless classics, creating the ideal choice for those who value high quality and aesthetic pleasure without compromising on comfort.',
-      attribution: '— Margit Argus, Studio ARGUS partner and interior architect'
-    },
+
     footer: {
       legal: (year) => `© ${year} Eedu Residences • Privacy • Cookies • Terms`
     },
@@ -505,14 +495,7 @@ const translations = {
       et: 'ENGLISH',
       en: 'EESTI'
     },
-    views360: {
-      title: '360° Views',
-      subtitle: 'Explore our apartments from every angle',
-      floor7: '7th Floor',
-      floor14: '14th Floor',
-      floor21: '21st Floor',
-      floor28: '28th Floor'
-    },
+
     stepInside: {
       title: 'STEP INSIDE'
     },
@@ -595,11 +578,10 @@ function ImageCollageSection() {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const images = [
-    '/interior.jpg',
-    '/outside.jpg',
-    '/Rooftop.jpg',
-    '/portrait.jpg',
-    '/amenity-leed-BCqnRh5Y.jpg'
+    '/panorams/panoraamid 7, 14, 21, 28/Torn 7. korrus 25m PANORAAM.jpg',
+    '/panorams/panoraamid 7, 14, 21, 28/Torn 14. korrus 48.1m PANORAAM.jpg',
+    '/panorams/panoraamid 7, 14, 21, 28/Torn 21. korrus 71.4m PANORAAM.jpg',
+    '/panorams/panoraamid 7, 14, 21, 28/Torn 28. korrus 98.8m PANORAAM.jpg'
   ];
 
   useEffect(() => {
@@ -704,17 +686,20 @@ export default function HomePage() {
       const scrollingUp = y < lastScrollY && scrollDifference > 5;
 
       if (headerRef.current) {
-        if (y <= 100) {
-          headerRef.current.classList.remove('solid');
-          headerRef.current.classList.remove('scrolled');
-          headerRef.current.classList.remove('hidden');
-        } else {
-          headerRef.current.classList.add('solid');
-          headerRef.current.classList.add('scrolled');
+        // Optimize class toggling: only change if needed
+        const isScrolled = y > 100;
+        const hasScrolledClass = headerRef.current.classList.contains('scrolled');
 
-          if (scrollingDown) {
+        if (isScrolled && !hasScrolledClass) {
+          headerRef.current.classList.add('solid', 'scrolled');
+        } else if (!isScrolled && hasScrolledClass) {
+          headerRef.current.classList.remove('solid', 'scrolled', 'hidden');
+        }
+
+        if (isScrolled) {
+          if (scrollingDown && !headerRef.current.classList.contains('hidden')) {
             headerRef.current.classList.add('hidden');
-          } else if (scrollingUp) {
+          } else if (scrollingUp && headerRef.current.classList.contains('hidden')) {
             headerRef.current.classList.remove('hidden');
           }
         }
@@ -725,19 +710,19 @@ export default function HomePage() {
 
       if (heroLogoRef.current) {
         const maxRange = Math.min(window.innerHeight * 0.7, 700);
-        let tVal = Math.max(0, Math.min(1, y / maxRange));
-        tVal = 1 - Math.pow(1 - tVal, 3);
-        const scale = 1 - tVal * 0.8;
-        const yShift = -50 - tVal * 16;
-        heroLogoRef.current.style.transform = `translate(-50%, ${yShift}%) scale(${scale})`;
+        if (y <= maxRange) {
+          let tVal = Math.max(0, Math.min(1, y / maxRange));
+          tVal = 1 - Math.pow(1 - tVal, 3);
+          const scale = 1 - tVal * 0.8;
+          const yShift = -50 - tVal * 16;
+          heroLogoRef.current.style.transform = `translate(-50%, ${yShift}%) scale(${scale})`;
+        }
       }
     };
 
     const handleScroll = () => {
       if (!ticking) {
-        window.requestAnimationFrame(() => {
-          onScroll();
-        });
+        window.requestAnimationFrame(onScroll);
         ticking = true;
       }
     };
@@ -754,24 +739,19 @@ export default function HomePage() {
     const video = heroVideoRef.current;
     if (!video) return;
 
-    const handleLoadedMetadata = () => {
-      const duration = video.duration;
-      if (duration > 10) {
-        video.addEventListener('timeupdate', () => {
-          if (video.currentTime >= duration - 10) {
-            video.pause();
-            video.currentTime = 0;
-            video.play();
-          }
-        });
+    // Use standard loop attribute for better performance
+    video.loop = true;
+
+    // Ensure video plays
+    const playVideo = async () => {
+      try {
+        await video.play();
+      } catch (err) {
+        console.log("Video autoplay failed:", err);
       }
     };
 
-    video.addEventListener('loadedmetadata', handleLoadedMetadata);
-
-    return () => {
-      video.removeEventListener('loadedmetadata', handleLoadedMetadata);
-    };
+    playVideo();
   }, []);
 
   useEffect(() => {
@@ -928,6 +908,7 @@ export default function HomePage() {
               src="/Cam_0160000_only_grass-1.jpg"
               alt="Balcony view of city skyline"
               className="text-showcase-image"
+              loading="lazy"
             />
           </div>
           <div className="text-showcase-right">
@@ -954,68 +935,15 @@ export default function HomePage() {
           </div>
         </section>
 
-        <ImageCollageSection />
+        <MemoizedImageCollageSection />
 
-        <ResidencesSection t={t} lang={lang} />
+        <MemoizedResidencesSection t={t} lang={lang} />
 
-        <section className="quote-section section" aria-label="Design Quote">
-          <div className="container quote-split">
-            <div className="quote-image-container">
-              <img
-                src="/interior image.jpeg"
-                alt="Refined interior"
-                className="quote-image"
-              />
-            </div>
-            <div className="quote-content">
-              <blockquote className="quote-text">
-                <span className="quote-mark">"</span>
-                <MagnetText key={`quote-text-${lang}`} className="quote-main">
-                  {t.quote.text}
-                </MagnetText>
-                <span className="quote-mark">"</span>
-              </blockquote>
-              <div className="quote-attribution">
-                <MagnetText key={`quote-attribution-${lang}`} as="span">{t.quote.attribution}</MagnetText>
-              </div>
-            </div>
-          </div>
-        </section>
 
-        <section id="apartments" className="three-image-feature section" aria-label="Features" key={`features-${lang}`}>
-          <ThreeImageFeatureSection
-            items={[t.features.item1, t.features.item2, t.features.item3]}
-            lang={lang}
-          />
-        </section>
 
-        {/* 360 Views CTAs */}
-        <section className="views360-section section" aria-label="360 Views">
-          <div className="container">
-            <div className="section-head">
-              <MagnetText as="h2" className="eyebrow">{t.views360.title}</MagnetText>
-              <p className="lede">{t.views360.subtitle}</p>
-            </div>
-            <div className="views360-grid">
-              <div className="views360-card">
-                <div className="views360-number">7</div>
-                <p className="views360-label">{t.views360.floor7}</p>
-              </div>
-              <div className="views360-card">
-                <div className="views360-number">14</div>
-                <p className="views360-label">{t.views360.floor14}</p>
-              </div>
-              <div className="views360-card">
-                <div className="views360-number">21</div>
-                <p className="views360-label">{t.views360.floor21}</p>
-              </div>
-              <div className="views360-card">
-                <div className="views360-number">28</div>
-                <p className="views360-label">{t.views360.floor28}</p>
-              </div>
-            </div>
-          </div>
-        </section>
+
+
+
 
         {/* Step Inside - Full Screen Section */}
         <section className="step-inside-section" aria-label="Step Inside">
@@ -1024,6 +952,7 @@ export default function HomePage() {
               src="/hoonest_image_2.jpg"
               alt="Building interior"
               className="step-inside-image"
+              loading="lazy"
               onError={(e) => {
                 e.target.src = "https://images.unsplash.com/photo-1543396675-7dfb8a92d0eb?q=80&w=1600&auto=format";
               }}
@@ -1049,6 +978,7 @@ export default function HomePage() {
                   src="/304.Helsinki.jpg"
                   alt="Interior design"
                   className="design-img"
+                  loading="lazy"
                   onError={(e) => {
                     e.target.src = "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format";
                   }}
@@ -1059,6 +989,7 @@ export default function HomePage() {
                   src="/eedu-2.jpeg"
                   alt="Architectural detail"
                   className="design-img"
+                  loading="lazy"
                   onError={(e) => {
                     e.target.src = "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format";
                   }}
@@ -1072,6 +1003,7 @@ export default function HomePage() {
               src="/Indoor.jpg"
               alt="Design showcase"
               className="design-img-full"
+              loading="lazy"
               onError={(e) => {
                 e.target.src = "https://images.unsplash.com/photo-1600607687644-c7171b42498b?q=80&w=2000&auto=format";
               }}
@@ -1093,6 +1025,7 @@ export default function HomePage() {
                   src="/East.jpeg"
                   alt="East view"
                   className="design-grid-img"
+                  loading="lazy"
                   onError={(e) => {
                     e.target.src = "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format";
                   }}
@@ -1107,6 +1040,7 @@ export default function HomePage() {
                   src="/E2.jpeg"
                   alt="West view"
                   className="design-grid-img"
+                  loading="lazy"
                   onError={(e) => {
                     e.target.src = "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800&auto=format";
                   }}
@@ -1121,6 +1055,7 @@ export default function HomePage() {
                   src="/S2.jpeg"
                   alt="South view"
                   className="design-grid-img"
+                  loading="lazy"
                   onError={(e) => {
                     e.target.src = "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=800&auto=format";
                   }}
@@ -1135,6 +1070,7 @@ export default function HomePage() {
                   src="/N2.jpeg"
                   alt="North view"
                   className="design-grid-img"
+                  loading="lazy"
                   onError={(e) => {
                     e.target.src = "https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=800&auto=format";
                   }}
@@ -1151,6 +1087,7 @@ export default function HomePage() {
               src="/Old town view.jpg"
               alt="Design showcase"
               className="design-img-full"
+              loading="lazy"
               onError={(e) => {
                 e.target.src = "https://images.unsplash.com/photo-1600607687644-c7171b42498b?q=80&w=2000&auto=format";
               }}
@@ -1198,6 +1135,13 @@ export default function HomePage() {
         </section>
 
         {/* Prime Location Section */}
+        <section id="apartments" className="three-image-feature section" aria-label="Features" key={`features-${lang}`}>
+          <MemoizedThreeImageFeatureSection
+            items={[t.features.item1, t.features.item2, t.features.item3]}
+            lang={lang}
+          />
+        </section>
+
         <section className="eedu-location-section section" aria-label="Location">
           <div className="container">
             <div className="section-head">

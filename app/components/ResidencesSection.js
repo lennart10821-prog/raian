@@ -2,25 +2,38 @@ import React, { useState, useRef, useEffect } from 'react';
 import { MagnetText } from './Magnet';
 
 const ResidencesSection = ({ t, lang }) => {
-    const [currentIndex, setCurrentIndex] = useState(0);
+    // Duplicate items for infinite scroll effect
+    const items = t.residences.items;
+    const extendedItems = [...items, ...items, ...items]; // Triple the items for smooth looping
+
+    // Start in the middle set of items
+    const [currentIndex, setCurrentIndex] = useState(items.length);
+    const [isTransitioning, setIsTransitioning] = useState(false);
     const trackRef = useRef(null);
 
+    const handleTransitionEnd = () => {
+        setIsTransitioning(false);
+        // If we've reached the end (start of 3rd set), jump back to start of 2nd set
+        if (currentIndex >= items.length * 2) {
+            setCurrentIndex(currentIndex - items.length);
+        }
+        // If we've reached the start (end of 1st set), jump forward to end of 2nd set
+        if (currentIndex < items.length) {
+            setCurrentIndex(currentIndex + items.length);
+        }
+    };
+
     const nextSlide = () => {
-        setCurrentIndex((prevIndex) =>
-            (prevIndex + 1 >= t.residences.items.length) ? 0 : prevIndex + 1
-        );
+        if (isTransitioning) return;
+        setIsTransitioning(true);
+        setCurrentIndex(prev => prev + 1);
     };
 
     const prevSlide = () => {
-        setCurrentIndex((prevIndex) =>
-            (prevIndex - 1 < 0) ? t.residences.items.length - 1 : prevIndex - 1
-        );
+        if (isTransitioning) return;
+        setIsTransitioning(true);
+        setCurrentIndex(prev => prev - 1);
     };
-
-    // Calculate transform based on index
-    // We want to show 1 full item + part of the next.
-    // Let's say item width is 60vw (or similar percentage).
-    // We slide by that width + gap.
 
     return (
         <section className="residences-section section" aria-label="Residences">
@@ -57,14 +70,32 @@ const ResidencesSection = ({ t, lang }) => {
                     <div
                         className="residences-track"
                         ref={trackRef}
+                        onTransitionEnd={handleTransitionEnd}
                         style={{
-                            '--current-index': currentIndex,
+                            transform: `translateX(calc(-${currentIndex * (100 / 3.5)}% - ${currentIndex * 20}px))`,
+                            transition: isTransitioning ? 'transform 0.5s ease-in-out' : 'none',
+                            display: 'flex',
+                            gap: '20px'
                         }}
                     >
-                        {t.residences.items.map((item, index) => (
-                            <div className="residences-item" key={index}>
+                        {extendedItems.map((item, index) => (
+                            <div
+                                className="residences-item"
+                                key={index}
+                                style={{
+                                    flex: '0 0 calc(100% / 3.5)',
+                                    minWidth: '300px'
+                                }}
+                            >
                                 <div className="residences-image-container">
-                                    <img src={item.image} alt={item.label} className="residences-image" />
+                                    <img
+                                        src={item.image}
+                                        alt={item.label}
+                                        className="residences-image"
+                                        onError={(e) => {
+                                            e.target.src = "/interior/interior.jpg"; // Fallback image
+                                        }}
+                                    />
                                 </div>
                                 <div className="residences-content">
                                     <span className="residences-label">{item.label}</span>

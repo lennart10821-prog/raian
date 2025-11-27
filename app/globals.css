@@ -889,101 +889,9 @@ input:checked+.slider:before {
   color: var(--muted);
 }
 
-/* Quote Section */
-.quote-section {
-  position: relative;
-  background: #fff;
-  padding: var(--space-8) 0;
-  overflow: hidden;
-}
 
-.quote-split {
-  display: flex;
-  align-items: center;
-  gap: var(--space-8);
-}
 
-.quote-image-container {
-  width: 45%;
-  flex-shrink: 0;
-}
 
-.quote-image {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4/5;
-  object-fit: cover;
-  border-radius: 4px;
-}
-
-.quote-content {
-  width: 55%;
-  text-align: left;
-  /* Text on the right side, aligned left */
-  padding-right: var(--space-6);
-}
-
-.quote-text {
-  margin: 0 0 var(--space-4);
-  position: relative;
-  display: flex;
-  align-items: flex-start;
-  gap: 0.2em;
-}
-
-.quote-mark {
-  font-family: Canela, "Playfair Display", Georgia, serif;
-  font-size: clamp(40px, 6vw, 80px);
-  /* Smaller quote marks */
-  line-height: 1;
-  color: var(--accent);
-  opacity: 0.3;
-  display: inline-block;
-  flex-shrink: 0;
-}
-
-.quote-main {
-  font-family: Canela, "Playfair Display", Georgia, serif;
-  font-size: clamp(1.25rem, 2vw, 1.75rem);
-  /* Significantly smaller text */
-  line-height: 1.5;
-  color: var(--accent);
-  font-weight: 400;
-  display: inline-block;
-  margin: 0;
-  letter-spacing: 0;
-}
-
-.quote-attribution {
-  margin: var(--space-4) 0 0;
-  font-size: 0.875rem;
-  color: var(--muted);
-  font-style: normal;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  padding-left: 2rem;
-  /* Align with text start */
-}
-
-@media (max-width: 768px) {
-  .quote-split {
-    flex-direction: column;
-  }
-
-  .quote-image-container,
-  .quote-content {
-    width: 100%;
-  }
-
-  .quote-content {
-    padding-right: 0;
-    text-align: center;
-  }
-
-  .quote-attribution {
-    padding-left: 0;
-  }
-}
 
 @media (max-width: 720px) {
   .quote-image-strip {
@@ -1579,19 +1487,6 @@ input:checked+.slider:before {
     padding: var(--space-3) var(--space-4);
   }
 
-  /* Quote Section */
-  .quote-mark {
-    font-size: clamp(40px, 10vw, 80px);
-  }
-
-  .quote-main {
-    font-size: clamp(20px, 4vw, 32px);
-  }
-
-  .quote-content {
-    padding: var(--space-6) var(--space-4);
-  }
-
   /* Two Column Layouts */
   .two-col {
     grid-template-columns: 1fr;
@@ -1717,94 +1612,7 @@ input:checked+.slider:before {
   }
 }
 
-/* Amenities Showcase Section */
-.amenities-showcase {
-  background: var(--bg);
-  padding: var(--space-9) 0;
-}
 
-.amenities-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-6);
-  margin-top: var(--space-6);
-  max-width: 1000px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.amenity-card {
-  padding: var(--space-4);
-  border: 1px solid var(--hairline);
-  background: var(--bg);
-  transition: all 0.3s ease;
-  position: relative;
-  overflow: hidden;
-}
-
-.amenity-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background: var(--accent);
-  transform: scaleX(0);
-  transition: transform 0.3s ease;
-}
-
-.amenity-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
-  border-color: var(--accent);
-}
-
-.amenity-card:hover::before {
-  transform: scaleX(1);
-}
-
-.amenity-card-header {
-  margin-bottom: var(--space-3);
-  /* Reduced spacing */
-}
-
-.amenity-title {
-  font-family: Canela, "Cormorant", "Playfair Display", Georgia, serif;
-  font-size: clamp(18px, 2vw, 24px);
-  font-weight: 600;
-  color: var(--fg);
-  margin: 0 0 var(--space-1) 0;
-  line-height: 1.2;
-}
-
-.amenity-subtitle {
-  font-size: 12px;
-  color: var(--muted);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  margin: 0;
-  font-weight: 500;
-}
-
-.amenity-description {
-  font-size: 15px;
-  line-height: 1.7;
-  color: var(--muted);
-  margin: 0;
-}
-
-.amenities-cta {
-  text-align: center;
-  margin-top: var(--space-8);
-}
-
-@media (max-width: 1024px) {
-  .amenities-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--space-5);
-  }
-}
 
 /* Mobile Menu Toggle (Hamburger) - Hidden on Desktop */
 .mobile-menu-toggle {
@@ -2359,7 +2167,7 @@ input:checked+.slider:before {
 /* Full-Width Image Slideshow */
 .collage-section {
   width: 100%;
-  height: 60vh;
+  height: 40vh;
   position: relative;
   overflow: hidden;
   background: #000;
@@ -2592,50 +2400,12 @@ input:checked+.slider:before {
     /* Show almost full item on mobile */
   }
 }
+
 /* ========================================
    EEDU-MAIN SECTIONS STYLES
    ======================================== */
 
-/* 360 Views Section */
-.views360-section {
-  padding: var(--space-9) 0;
-  background: var(--secondary-bg);
-}
 
-.views360-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: var(--space-6);
-  margin-top: var(--space-8);
-}
-
-.views360-card {
-  background: var(--bg);
-  padding: var(--space-8);
-  text-align: center;
-  border-radius: 4px;
-  transition: all 0.3s ease;
-  cursor: pointer;
-}
-
-.views360-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
-}
-
-.views360-number {
-  font-size: 3rem;
-  font-weight: 300;
-  color: var(--accent);
-  margin-bottom: var(--space-3);
-}
-
-.views360-label {
-  font-family: 'Inter', sans-serif;
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--fg);
-}
 
 /* Step Inside Section */
 .step-inside-section {
@@ -2795,19 +2565,17 @@ input:checked+.slider:before {
 }
 
 @media (max-width: 768px) {
-  .views360-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  
+
+
   .design-images-row {
     flex-direction: column;
   }
-  
+
   .design-image-small,
   .design-image-large {
     max-width: 100%;
   }
-  
+
   .design-grid-2x2 {
     gap: var(--space-3);
   }
@@ -2993,16 +2761,16 @@ input:checked+.slider:before {
   .eedu-news-grid {
     grid-template-columns: 1fr;
   }
-  
+
   .eedu-location-grid {
     grid-template-columns: 1fr;
   }
-  
+
   .eedu-cta-buttons {
     flex-direction: column;
     align-items: center;
   }
-  
+
   .eedu-cta-button {
     width: 100%;
     max-width: 300px;
