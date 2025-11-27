@@ -2777,3 +2777,33 @@ input:checked+.slider:before {
     text-align: center;
   }
 }
+
+/* Design Text Content */
+.design-text-content {
+  text-align: center;
+  margin-bottom: var(--space-8);
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.design-tagline {
+  font-family: Canela, "Playfair Display", Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: var(--space-3);
+  display: inline-block;
+  background: rgba(var(--accent-rgb), 0.1);
+  /* Optional: subtle background */
+  padding: 4px 8px;
+}
+
+.design-description {
+  font-family: Canela, "Playfair Display", Georgia, serif;
+  font-size: clamp(24px, 4vw, 40px);
+  line-height: 1.2;
+  color: var(--fg);
+  margin: 0;
+}

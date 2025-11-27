@@ -624,6 +624,29 @@ export default function HomePage() {
   const [lang, setLang] = useState('en');
   const [formLocked, setFormLocked] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [stepInsideImage, setStepInsideImage] = useState('/hoonest_image_2.jpg');
+
+  useEffect(() => {
+    const images = [
+      '/interior/3D/001.Berlin.jpg',
+      '/interior/3D/002.Berlin.jpg',
+      '/interior/3D/003.Berlin.jpg',
+      '/interior/3D/004.Helsinki.jpg',
+      '/interior/3D/005.Helsinki.jpg',
+      '/interior/3D/006.Helsinki.jpg',
+      '/interior/3D/007.Tokyo.jpg',
+      '/interior/3D/008.Tokyo.jpg',
+      '/interior/3D/009.Tokyo.jpg',
+      '/interior/3D/010.Berlin.jpg',
+      '/interior/3D/011.Berlin.jpg',
+      '/interior/3D/012.Helsinki.jpg',
+      '/interior/3D/013.Helsinki.jpg',
+      '/interior/3D/014.Tokyo.jpg',
+      '/interior/3D/015.Tokyo.jpg'
+    ];
+    const randomImage = images[Math.floor(Math.random() * images.length)];
+    setStepInsideImage(randomImage);
+  }, []);
 
   const headerRef = useRef(null);
   const heroMediaRef = useRef(null);
@@ -949,7 +972,7 @@ export default function HomePage() {
         <section className="step-inside-section" aria-label="Step Inside">
           <div className="step-inside-image-container">
             <img
-              src="/hoonest_image_2.jpg"
+              src={stepInsideImage}
               alt="Building interior"
               className="step-inside-image"
               loading="lazy"
@@ -1001,90 +1024,6 @@ export default function HomePage() {
           <div className="design-full-width-image">
             <img
               src="/Indoor.jpg"
-              alt="Design showcase"
-              className="design-img-full"
-              loading="lazy"
-              onError={(e) => {
-                e.target.src = "https://images.unsplash.com/photo-1600607687644-c7171b42498b?q=80&w=2000&auto=format";
-              }}
-            />
-          </div>
-        </section>
-
-        {/* Design Section 3 - 4 Image Grid */}
-        <section className="design-section-3 section" aria-label="Views">
-          <div className="container">
-            <div className="design-text-content">
-              <p className="design-tagline">{t.design.section3.tagline}</p>
-              <p className="design-description">{t.design.section3.description}</p>
-            </div>
-
-            <div className="design-grid-2x2">
-              <div className="design-grid-item">
-                <img
-                  src="/East.jpeg"
-                  alt="East view"
-                  className="design-grid-img"
-                  loading="lazy"
-                  onError={(e) => {
-                    e.target.src = "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format";
-                  }}
-                />
-                <div className="design-grid-label">
-                  <p>East View</p>
-                </div>
-              </div>
-
-              <div className="design-grid-item">
-                <img
-                  src="/E2.jpeg"
-                  alt="West view"
-                  className="design-grid-img"
-                  loading="lazy"
-                  onError={(e) => {
-                    e.target.src = "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800&auto=format";
-                  }}
-                />
-                <div className="design-grid-label">
-                  <p>West View</p>
-                </div>
-              </div>
-
-              <div className="design-grid-item">
-                <img
-                  src="/S2.jpeg"
-                  alt="South view"
-                  className="design-grid-img"
-                  loading="lazy"
-                  onError={(e) => {
-                    e.target.src = "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=800&auto=format";
-                  }}
-                />
-                <div className="design-grid-label">
-                  <p>South View</p>
-                </div>
-              </div>
-
-              <div className="design-grid-item">
-                <img
-                  src="/N2.jpeg"
-                  alt="North view"
-                  className="design-grid-img"
-                  loading="lazy"
-                  onError={(e) => {
-                    e.target.src = "https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=800&auto=format";
-                  }}
-                />
-                <div className="design-grid-label">
-                  <p>North View</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div className="design-full-width-image">
-            <img
-              src="/Old town view.jpg"
               alt="Design showcase"
               className="design-img-full"
               loading="lazy"
