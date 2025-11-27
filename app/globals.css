@@ -29,6 +29,17 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  -webkit-backface-visibility: hidden;
+  -moz-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -webkit-transform: translate3d(0, 0, 0);
+  -moz-transform: translate3d(0, 0, 0);
+  transform: translate3d(0, 0, 0);
 }
 
 :root {
@@ -64,12 +75,17 @@ body {
 
 body {
   margin: 0;
-  background: #ffffff;
+  padding: 0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
   color: var(--fg);
-  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
-  line-height: 1.5;
+  line-height: 1.6;
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
+  transform: translateZ(0);
+  will-change: scroll-position;
 }
 
 /* Scroll Animation Styles */
@@ -1049,9 +1065,15 @@ input:checked+.slider:before {
   align-items: center;
 }
 
-.two-col .media img {
-  width: 100%;
+.two-col .media img,
+.two-col .media video {
+  max-width: 100%;
   height: auto;
+  display: block;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  transform: translateZ(0);
+  backface-visibility: hidden;
   border-radius: 16px;
   border: 1px solid var(--hairline);
 }
@@ -2181,11 +2203,15 @@ input:checked+.slider:before {
   width: 100%;
   height: 100%;
   opacity: 0;
-  transition: opacity 1.5s ease-in-out;
+  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: opacity;
+  backface-visibility: hidden;
+  transform: translateZ(0);
 }
 
 .collage-slide.active {
   opacity: 1;
+  z-index: 1;
 }
 
 .collage-slide img {
@@ -2194,6 +2220,8 @@ input:checked+.slider:before {
   object-fit: cover;
   object-position: center;
   display: block;
+  transform: translateZ(0);
+  backface-visibility: hidden;
 }
 
 /* Collage navigation dots */
@@ -2314,10 +2342,11 @@ input:checked+.slider:before {
 .residences-track {
   display: flex;
   gap: var(--space-8);
-  /* Calculate transform based on index and item width (60%) + gap */
   transform: translateX(calc(var(--current-index) * -1 * (60% + var(--space-8))));
-  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
   will-change: transform;
+  backface-visibility: hidden;
+  perspective: 1000px;
 }
 
 .residences-item {
