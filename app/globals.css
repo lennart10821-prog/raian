@@ -2510,7 +2510,7 @@ input:checked+.slider:before {
 }
 
 .design-full-width-image {
-  margin-top: var(--space-9);
+  margin-top: var(--space-6);
   width: 100vw;
   position: relative;
   left: 50%;
