@@ -215,6 +215,86 @@ const translations = {
     langToggle: {
       et: 'ENGLISH',
       en: 'EESTI'
+    },
+    views360: {
+      title: '360° Vaated',
+      subtitle: 'Avastage meie korterid igast nurkast',
+      floor7: '7. korrus',
+      floor14: '14. korrus',
+      floor21: '21. korrus',
+      floor28: '28. korrus'
+    },
+    stepInside: {
+      title: 'ASTU SISSE'
+    },
+    design: {
+      section2: {
+        tagline: 'UUS PEATÜKK',
+        description: 'Kodud disainitud täiuslikkuseni'
+      },
+      section3: {
+        tagline: 'PANORAAMILISED LINNAVAATED',
+        description: 'Nautige hingetõmbavaid vaateid ilusa Tallinna linna peale.'
+      }
+    },
+    eeduAmenities: {
+      title: 'Hoone ja Mugavused',
+      subtitle: 'Koge luksuslikku elu',
+      gym: 'Jõusaal',
+      parking: 'Parkla',
+      lounge: 'Salong',
+      terrace: 'Terass',
+      smarthouse: 'Nutimaja'
+    },
+    eeduApartments: {
+      title: 'Soovitatud Korterid',
+      subtitle: 'Leidke oma ideaalne kodu',
+      viewAll: 'Vaata Kõiki Kortereid',
+      liveLuxuriously: 'Elage Luksuslikult',
+      floor: '{{floor}}. korrus',
+      bedrooms: '{{count}} magamistuba',
+      viewDetails: 'Vaata Üksikasju',
+      net: 'Puhas Pindala',
+      balcony: 'Rõdu',
+      priceOnRequest: 'Hind Kokkuleppel'
+    },
+    eeduLocation: {
+      title: 'Sobiv Asukoht',
+      subtitle: 'Tallinna südames',
+      stockmann: 'Stockmann',
+      theatre: 'Eesti Teater',
+      rotermann: 'Rotermanni Kvartal',
+      walkingDistance: 'm jalgsi'
+    },
+    eeduCta: {
+      title: 'Valmis Leidma Oma Kodu?',
+      subtitle: 'Broneerige vaatamine või tutvuge saadaolevate korteritega',
+      schedule: 'Broneeri Vaatamine',
+      viewApartments: 'Vaata Kortereid'
+    },
+    eeduNews: {
+      title: 'Uudised ja Uuendused',
+      readMore: 'Loe Edasi',
+      item1: {
+        date: '2024-01-15',
+        title: 'Suurepärane Avamispäev',
+        excerpt: 'Liituge EEDU Korterite ametliku avamisega'
+      },
+      item2: {
+        date: '2024-01-10',
+        title: 'Jätkusuutliku Elu Algatus',
+        excerpt: 'Meie pühendumus LEED Plaatina sertifitseerimisele'
+      },
+      item3: {
+        date: '2024-01-05',
+        title: 'Uued Mugavused Saadaval',
+        excerpt: 'Spordiklubi ja katusekohvik nüüd elanikele avatud'
+      },
+      item4: {
+        date: '2023-12-20',
+        title: 'Ehitusmärkmik',
+        excerpt: 'Hoone valmimine ja lõplikud kontrollid'
+      }
     }
   },
   en: {
@@ -424,6 +504,86 @@ const translations = {
     langToggle: {
       et: 'ENGLISH',
       en: 'EESTI'
+    },
+    views360: {
+      title: '360° Views',
+      subtitle: 'Explore our apartments from every angle',
+      floor7: '7th Floor',
+      floor14: '14th Floor',
+      floor21: '21st Floor',
+      floor28: '28th Floor'
+    },
+    stepInside: {
+      title: 'STEP INSIDE'
+    },
+    design: {
+      section2: {
+        tagline: 'NEW CHAPTER',
+        description: 'Homes designed to excellence'
+      },
+      section3: {
+        tagline: 'PANORAMIC CITYSCAPES',
+        description: 'Enjoy breathtaking views across the beautiful city of Tallinn.'
+      }
+    },
+    eeduAmenities: {
+      title: 'Building & Amenities',
+      subtitle: 'Experience luxury living',
+      gym: 'Gym',
+      parking: 'Parking',
+      lounge: 'Lounge',
+      terrace: 'Terrace',
+      smarthouse: 'Smart House'
+    },
+    eeduApartments: {
+      title: 'Featured Apartments',
+      subtitle: 'Discover your perfect home',
+      viewAll: 'View All Apartments',
+      liveLuxuriously: 'Live Luxuriously',
+      floor: 'Floor {{floor}}',
+      bedrooms: '{{count}} bedroom',
+      viewDetails: 'View Details',
+      net: 'Net Area',
+      balcony: 'Balcony',
+      priceOnRequest: 'Price on Request'
+    },
+    eeduLocation: {
+      title: 'Prime Location',
+      subtitle: 'In the heart of Tallinn',
+      stockmann: 'Stockmann',
+      theatre: 'Estonian Theatre',
+      rotermann: 'Rotermann Quarter',
+      walkingDistance: 'm walking distance'
+    },
+    eeduCta: {
+      title: 'Ready to Find Your Home?',
+      subtitle: 'Schedule a viewing or explore our available apartments',
+      schedule: 'Schedule a Viewing',
+      viewApartments: 'View Apartments'
+    },
+    eeduNews: {
+      title: 'News & Updates',
+      readMore: 'Read More',
+      item1: {
+        date: '2024-01-15',
+        title: 'Grand Opening Celebration',
+        excerpt: 'Join us for the official opening of EEDU Apartments'
+      },
+      item2: {
+        date: '2024-01-10',
+        title: 'Sustainable Living Initiative',
+        excerpt: 'Our commitment to LEED Platinum certification'
+      },
+      item3: {
+        date: '2024-01-05',
+        title: 'New Amenities Available',
+        excerpt: 'Sports club and roof garden now open to residents'
+      },
+      item4: {
+        date: '2023-12-20',
+        title: 'Construction Milestone',
+        excerpt: 'Building completion and final inspections'
+      }
     }
   }
 };
@@ -748,14 +908,10 @@ export default function HomePage() {
             <img className="hero-logo-img" src="/eedu_logo_sharpened.png" alt="Eedu" />
           </div>
           <div className="hero-media" data-parallax ref={heroMediaRef}>
-            <video
-              ref={heroVideoRef}
-              src="/hero-banner-video.mp4"
-              autoPlay
-              loop
-              muted
-              playsInline
-              className="hero-video"
+            <img
+              src="/hero-banner.jpg"
+              alt="Hero banner"
+              className="hero-image"
             />
           </div>
           <div className="hero-bottom-left-text" ref={heroBottomTextRef}>
@@ -831,6 +987,271 @@ export default function HomePage() {
             items={[t.features.item1, t.features.item2, t.features.item3]}
             lang={lang}
           />
+        </section>
+
+        {/* 360 Views CTAs */}
+        <section className="views360-section section" aria-label="360 Views">
+          <div className="container">
+            <div className="section-head">
+              <MagnetText as="h2" className="eyebrow">{t.views360.title}</MagnetText>
+              <p className="lede">{t.views360.subtitle}</p>
+            </div>
+            <div className="views360-grid">
+              <div className="views360-card">
+                <div className="views360-number">7</div>
+                <p className="views360-label">{t.views360.floor7}</p>
+              </div>
+              <div className="views360-card">
+                <div className="views360-number">14</div>
+                <p className="views360-label">{t.views360.floor14}</p>
+              </div>
+              <div className="views360-card">
+                <div className="views360-number">21</div>
+                <p className="views360-label">{t.views360.floor21}</p>
+              </div>
+              <div className="views360-card">
+                <div className="views360-number">28</div>
+                <p className="views360-label">{t.views360.floor28}</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Step Inside - Full Screen Section */}
+        <section className="step-inside-section" aria-label="Step Inside">
+          <div className="step-inside-image-container">
+            <img
+              src="/hoonest_image_2.jpg"
+              alt="Building interior"
+              className="step-inside-image"
+              onError={(e) => {
+                e.target.src = "https://images.unsplash.com/photo-1543396675-7dfb8a92d0eb?q=80&w=1600&auto=format";
+              }}
+            />
+            <div className="step-inside-overlay"></div>
+          </div>
+          <div className="step-inside-content">
+            <h2 className="step-inside-title">{t.stepInside.title}</h2>
+          </div>
+        </section>
+
+        {/* Design Section 2 */}
+        <section className="design-section-2 section" aria-label="Design">
+          <div className="container">
+            <div className="design-text-content">
+              <p className="design-tagline">{t.design.section2.tagline}</p>
+              <p className="design-description">{t.design.section2.description}</p>
+            </div>
+
+            <div className="design-images-row">
+              <div className="design-image-small">
+                <img
+                  src="/304.Helsinki.jpg"
+                  alt="Interior design"
+                  className="design-img"
+                  onError={(e) => {
+                    e.target.src = "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format";
+                  }}
+                />
+              </div>
+              <div className="design-image-large">
+                <img
+                  src="/eedu-2.jpeg"
+                  alt="Architectural detail"
+                  className="design-img"
+                  onError={(e) => {
+                    e.target.src = "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format";
+                  }}
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className="design-full-width-image">
+            <img
+              src="/Indoor.jpg"
+              alt="Design showcase"
+              className="design-img-full"
+              onError={(e) => {
+                e.target.src = "https://images.unsplash.com/photo-1600607687644-c7171b42498b?q=80&w=2000&auto=format";
+              }}
+            />
+          </div>
+        </section>
+
+        {/* Design Section 3 - 4 Image Grid */}
+        <section className="design-section-3 section" aria-label="Views">
+          <div className="container">
+            <div className="design-text-content">
+              <p className="design-tagline">{t.design.section3.tagline}</p>
+              <p className="design-description">{t.design.section3.description}</p>
+            </div>
+
+            <div className="design-grid-2x2">
+              <div className="design-grid-item">
+                <img
+                  src="/East.jpeg"
+                  alt="East view"
+                  className="design-grid-img"
+                  onError={(e) => {
+                    e.target.src = "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format";
+                  }}
+                />
+                <div className="design-grid-label">
+                  <p>East View</p>
+                </div>
+              </div>
+
+              <div className="design-grid-item">
+                <img
+                  src="/E2.jpeg"
+                  alt="West view"
+                  className="design-grid-img"
+                  onError={(e) => {
+                    e.target.src = "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800&auto=format";
+                  }}
+                />
+                <div className="design-grid-label">
+                  <p>West View</p>
+                </div>
+              </div>
+
+              <div className="design-grid-item">
+                <img
+                  src="/S2.jpeg"
+                  alt="South view"
+                  className="design-grid-img"
+                  onError={(e) => {
+                    e.target.src = "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=800&auto=format";
+                  }}
+                />
+                <div className="design-grid-label">
+                  <p>South View</p>
+                </div>
+              </div>
+
+              <div className="design-grid-item">
+                <img
+                  src="/N2.jpeg"
+                  alt="North view"
+                  className="design-grid-img"
+                  onError={(e) => {
+                    e.target.src = "https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=800&auto=format";
+                  }}
+                />
+                <div className="design-grid-label">
+                  <p>North View</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="design-full-width-image">
+            <img
+              src="/Old town view.jpg"
+              alt="Design showcase"
+              className="design-img-full"
+              onError={(e) => {
+                e.target.src = "https://images.unsplash.com/photo-1600607687644-c7171b42498b?q=80&w=2000&auto=format";
+              }}
+            />
+          </div>
+        </section>
+
+        {/* Eedu News Section */}
+        <section className="eedu-news-section section" aria-label="News">
+          <div className="container">
+            <div className="section-head">
+              <MagnetText as="h2" className="eyebrow">{t.eeduNews.title}</MagnetText>
+            </div>
+
+            <div className="eedu-news-grid">
+              <div className="eedu-news-card">
+                <div className="eedu-news-date">{t.eeduNews.item1.date}</div>
+                <h3 className="eedu-news-title">{t.eeduNews.item1.title}</h3>
+                <p className="eedu-news-excerpt">{t.eeduNews.item1.excerpt}</p>
+                <a href="#" className="eedu-news-link">{t.eeduNews.readMore} →</a>
+              </div>
+
+              <div className="eedu-news-card">
+                <div className="eedu-news-date">{t.eeduNews.item2.date}</div>
+                <h3 className="eedu-news-title">{t.eeduNews.item2.title}</h3>
+                <p className="eedu-news-excerpt">{t.eeduNews.item2.excerpt}</p>
+                <a href="#" className="eedu-news-link">{t.eeduNews.readMore} →</a>
+              </div>
+
+              <div className="eedu-news-card">
+                <div className="eedu-news-date">{t.eeduNews.item3.date}</div>
+                <h3 className="eedu-news-title">{t.eeduNews.item3.title}</h3>
+                <p className="eedu-news-excerpt">{t.eeduNews.item3.excerpt}</p>
+                <a href="#" className="eedu-news-link">{t.eeduNews.readMore} →</a>
+              </div>
+
+              <div className="eedu-news-card">
+                <div className="eedu-news-date">{t.eeduNews.item4.date}</div>
+                <h3 className="eedu-news-title">{t.eeduNews.item4.title}</h3>
+                <p className="eedu-news-excerpt">{t.eeduNews.item4.excerpt}</p>
+                <a href="#" className="eedu-news-link">{t.eeduNews.readMore} →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Prime Location Section */}
+        <section className="eedu-location-section section" aria-label="Location">
+          <div className="container">
+            <div className="section-head">
+              <MagnetText as="h2" className="eyebrow">{t.eeduLocation.title}</MagnetText>
+              <p className="lede">{t.eeduLocation.subtitle}</p>
+            </div>
+
+            <div className="eedu-location-grid">
+              <div className="eedu-location-card">
+                <div className="eedu-location-icon">📍</div>
+                <h3 className="eedu-location-name">{t.eeduLocation.stockmann}</h3>
+                <p className="eedu-location-distance">200 {t.eeduLocation.walkingDistance}</p>
+              </div>
+
+              <div className="eedu-location-card">
+                <div className="eedu-location-icon">📍</div>
+                <h3 className="eedu-location-name">{t.eeduLocation.theatre}</h3>
+                <p className="eedu-location-distance">500 {t.eeduLocation.walkingDistance}</p>
+              </div>
+
+              <div className="eedu-location-card">
+                <div className="eedu-location-icon">📍</div>
+                <h3 className="eedu-location-name">{t.eeduLocation.rotermann}</h3>
+                <p className="eedu-location-distance">800 {t.eeduLocation.walkingDistance}</p>
+              </div>
+            </div>
+
+            <div className="eedu-location-map">
+              <iframe
+                src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=Lennuki+4,Tallinn,Estonia&zoom=15&maptype=roadmap"
+                width="100%"
+                height="500"
+                style={{ border: 0, borderRadius: '8px' }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="EEDU Apartments at Lennuki 4, Tallinn"
+              />
+            </div>
+          </div>
+        </section>
+
+        {/* Final CTA Section */}
+        <section className="eedu-cta-section section" aria-label="Call to Action">
+          <div className="container">
+            <div className="eedu-cta-content">
+              <h2 className="eedu-cta-title">{t.eeduCta.title}</h2>
+              <p className="eedu-cta-subtitle">{t.eeduCta.subtitle}</p>
+              <div className="eedu-cta-buttons">
+                <a href="#contact" className="eedu-cta-button primary">{t.eeduCta.schedule}</a>
+                <a href="#apartments" className="eedu-cta-button secondary">{t.eeduCta.viewApartments}</a>
+              </div>
+            </div>
+          </div>
         </section>
 
 
