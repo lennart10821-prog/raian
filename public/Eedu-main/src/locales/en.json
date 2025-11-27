@@ -1,0 +1,127 @@
+{
+  "home": {
+    "hero": {
+      "title": "Premium Living in the Heart of Tallinn",
+      "subtitle": "Experience luxury apartments with stunning views, world-class amenities, and sustainable design in Estonia's capital.",
+      "imageAlt": "EEDU Apartments building exterior"
+    },
+    "views360": {
+      "title": "360° Virtual Views",
+      "subtitle": "Explore our apartments from every angle",
+      "floor7": "Floor 7",
+      "floor14": "Floor 14",
+      "floor21": "Floor 21",
+      "floor28": "Floor 28"
+    },
+    "amenities": {
+      "title": "Building & Amenities",
+      "subtitle": "Everything you need for modern living"
+    },
+    "apartments": {
+      "title": "Featured Apartments",
+      "subtitle": "Discover our most popular residences",
+      "viewAll": "View All Apartments"
+    },
+    "location": {
+      "title": "Prime Location",
+      "subtitle": "In the heart of Tallinn's most vibrant district",
+      "stockmann": "Stockmann Shopping Center",
+      "theatre": "Estonian National Opera",
+      "rotermann": "Rotermann Quarter",
+      "walkingDistance": "m walking distance"
+    },
+    "cta": {
+      "title": "Ready to Find Your New Home?",
+      "subtitle": "Schedule a viewing or explore our available apartments",
+      "schedule": "Schedule a Viewing",
+      "viewApartments": "View All Apartments"
+    }
+  },
+  "building": {
+    "features": {
+      "leedTitle": "LEED Platinum Certified",
+      "leedDesc": "Sustainable building design meeting the highest environmental standards.",
+      "lifestyleTitle": "Live, Work, Learn, Dine",
+      "lifestyleDesc": "Integrated spaces for all aspects of modern life.",
+      "parkingTitle": "Underground Parking",
+      "parkingDesc": "Secure parking spaces available for residents.",
+      "bookingTitle": "Bookable Amenities",
+      "bookingDesc": "Reserve meeting rooms, event spaces, and more.",
+      "sportsTitle": "Sports Club",
+      "sportsDesc": "State-of-the-art fitness center and sports facilities.",
+      "roofGardenTitle": "Public Roof Garden",
+      "roofGardenDesc": "Beautiful green space with panoramic city views."
+    }
+  },
+  "apartments": {
+    "card": {
+      "floor": "Floor {{floor}}",
+      "bedrooms": "{{count}} bedroom",
+      "bedrooms_plural": "{{count}} bedrooms",
+      "viewDetails": "View Details"
+    },
+    "title": "Available Apartments",
+    "subtitle": "Find your perfect home",
+    "filter": {
+      "bedrooms": "Bedrooms",
+      "floor": "Floor",
+      "price": "Price Range",
+      "apply": "Apply Filters",
+      "reset": "Reset"
+    }
+  },
+  "apartmentDetail": {
+    "net": "Net Area",
+    "gross": "Gross Area",
+    "balcony": "Balcony",
+    "price": "Price",
+    "priceOnRequest": "Price on Request",
+    "status": "Status",
+    "available": "Available",
+    "sold": "Sold",
+    "reserved": "Reserved",
+    "contact": "Contact Us",
+    "schedule": "Schedule Viewing"
+  },
+  "vision": {
+    "news": {
+      "title": "News & Updates",
+      "readMore": "Read More",
+      "item1": {
+        "date": "December 15, 2023",
+        "title": "Grand Opening Celebration",
+        "excerpt": "Join us for the official opening of EEDU Apartments with special events and exclusive viewings."
+      },
+      "item2": {
+        "date": "November 20, 2023",
+        "title": "Sustainable Living Award",
+        "excerpt": "EEDU Apartments receives LEED Platinum certification for exceptional environmental performance."
+      },
+      "item3": {
+        "date": "October 10, 2023",
+        "title": "New Amenities Now Open",
+        "excerpt": "Our state-of-the-art fitness center and roof garden are now available for residents."
+      },
+      "item4": {
+        "date": "September 5, 2023",
+        "title": "Construction Milestone Reached",
+        "excerpt": "We're excited to announce that construction has reached completion on all floors."
+      }
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "apartments": "Apartments",
+    "building": "Building",
+    "location": "Location",
+    "contact": "Contact"
+  },
+  "footer": {
+    "address": "Lennuki 4, Tallinn, Estonia",
+    "phone": "+372 123 4567",
+    "email": "info@eeduapartments.ee",
+    "rights": "All rights reserved."
+  }
+}
+
+

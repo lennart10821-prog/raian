@@ -1,0 +1,127 @@
+{
+  "home": {
+    "hero": {
+      "title": "Premium Elu Tallinna Südamikus",
+      "subtitle": "Koge luksuslikke kortereid võrratute vaadetega, maailmatasemel hoonetega ja jätkusuutliku disainiga Eesti pealinnas.",
+      "imageAlt": "EEDU Korterite hoone välisvaade"
+    },
+    "views360": {
+      "title": "360° Virtuaalvaated",
+      "subtitle": "Avasta meie korterid igast nurgast",
+      "floor7": "7. korrus",
+      "floor14": "14. korrus",
+      "floor21": "21. korrus",
+      "floor28": "28. korrus"
+    },
+    "amenities": {
+      "title": "Hoone ja Hooned",
+      "subtitle": "Kõik, mida vajate kaasaegseks eluks"
+    },
+    "apartments": {
+      "title": "Soovitatud Korterid",
+      "subtitle": "Avasta meie populaarseimad elamud",
+      "viewAll": "Vaata Kõiki Kortereid"
+    },
+    "location": {
+      "title": "Pealine Asukoht",
+      "subtitle": "Tallinna kõige elavama linnaosa südames",
+      "stockmann": "Stockmanni Kaubamaja",
+      "theatre": "Eesti Rahvusooper",
+      "rotermann": "Rotermanni Kvartal",
+      "walkingDistance": "m jalgsi"
+    },
+    "cta": {
+      "title": "Valmis Leidma Oma Uue Kodu?",
+      "subtitle": "Broneeri vaatamine või tutvu meie saadaolevate korteritega",
+      "schedule": "Broneeri Vaatamine",
+      "viewApartments": "Vaata Kõiki Kortereid"
+    }
+  },
+  "building": {
+    "features": {
+      "leedTitle": "LEED Plaatina Serteeritud",
+      "leedDesc": "Jätkusuutlik hoone disain, mis vastab kõrgeimatele keskkonnanõuetele.",
+      "lifestyleTitle": "Elu, Töö, Õpe, Söömine",
+      "lifestyleDesc": "Integreeritud ruumid kõigi kaasaegse elu aspektide jaoks.",
+      "parkingTitle": "Maapealne Parkla",
+      "parkingDesc": "Turvalised parkimiskohad elanikele.",
+      "bookingTitle": "Broneeritavad Hooned",
+      "bookingDesc": "Broneeri koosolekuruume, sündmuste ruume ja palju muud.",
+      "sportsTitle": "Spordiklubi",
+      "sportsDesc": "Tipptasemel fitnessikeskus ja spordirajatised.",
+      "roofGardenTitle": "Avalik Katuseaed",
+      "roofGardenDesc": "Ilus roheala panoraamvaatega linna peale."
+    }
+  },
+  "apartments": {
+    "card": {
+      "floor": "{{floor}}. korrus",
+      "bedrooms": "{{count}} magamistuba",
+      "bedrooms_plural": "{{count}} magamituba",
+      "viewDetails": "Vaata Üksikasju"
+    },
+    "title": "Saadaolevad Korterid",
+    "subtitle": "Leia oma ideaalne kodu",
+    "filter": {
+      "bedrooms": "Magamistoad",
+      "floor": "Korrus",
+      "price": "Hinnavahemik",
+      "apply": "Rakenda Filtrid",
+      "reset": "Lähtesta"
+    }
+  },
+  "apartmentDetail": {
+    "net": "Puhaspindala",
+    "gross": "Brutopindala",
+    "balcony": "Rõdu",
+    "price": "Hind",
+    "priceOnRequest": "Hind Kokkuleppel",
+    "status": "Olek",
+    "available": "Saadaval",
+    "sold": "Müüdud",
+    "reserved": "Broneeritud",
+    "contact": "Võta Ühendust",
+    "schedule": "Broneeri Vaatamine"
+  },
+  "vision": {
+    "news": {
+      "title": "Uudised ja Uuendused",
+      "readMore": "Loe Edasi",
+      "item1": {
+        "date": "15. detsember 2023",
+        "title": "Suurepärane Avamispidu",
+        "excerpt": "Liitu meiega EEDU Korterite ametlikul avamisel eriliste sündmuste ja eksklusiivsete vaatamistega."
+      },
+      "item2": {
+        "date": "20. november 2023",
+        "title": "Jätkusuutliku Elu Auhind",
+        "excerpt": "EEDU Korterid saab LEED Plaatina sertifikaadi erakordse keskkonnatulemuse eest."
+      },
+      "item3": {
+        "date": "10. oktoober 2023",
+        "title": "Uued Hooned Nüüd Avatud",
+        "excerpt": "Meie tipptasemel fitnessikeskus ja katuseaed on nüüd elanikele saadaval."
+      },
+      "item4": {
+        "date": "5. september 2023",
+        "title": "Ehitusmärgistus Saavutatud",
+        "excerpt": "Oleme põnevil teatama, et ehitus on lõpetatud kõigil korrustel."
+      }
+    }
+  },
+  "nav": {
+    "home": "Kodu",
+    "apartments": "Korterid",
+    "building": "Hoone",
+    "location": "Asukoht",
+    "contact": "Kontakt"
+  },
+  "footer": {
+    "address": "Lennuki 4, Tallinn, Eesti",
+    "phone": "+372 123 4567",
+    "email": "info@eeduapartments.ee",
+    "rights": "Kõik õigused kaitstud."
+  }
+}
+
+
